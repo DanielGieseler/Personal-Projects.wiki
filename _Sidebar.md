@@ -1,3 +1,5 @@
+[Home](https://github.com/DanielGieseler/Personal-Projects/wiki)  
+
 :books: [Document AI with LLMs](https://github.com/DanielGieseler/Personal-Projects/wiki/Document-AI-with-LLMs)  
 
 :compass: [Specialized Pathfinding Algorithm](https://github.com/DanielGieseler/Personal-Projects/wiki/Specialized-Pathfinding-Algorithm)  
