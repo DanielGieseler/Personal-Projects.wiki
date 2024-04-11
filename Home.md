@@ -2,4 +2,4 @@ This repository showcases some interesting and visually appealing personal proje
 
 They are organized in the sidebar.
 
-Every project's code is available [here](https://github.com/DanielGieseler/Personal-Projects).
+Every project code is available [here](https://github.com/DanielGieseler/Personal-Projects).
